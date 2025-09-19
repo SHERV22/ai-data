@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scipy
+scikit-learn
+requests
+python-multipart
+aiofiles
+matplotlib
+seaborn
+plotly
+transformers
+torch
+accelerate
+bitsandbytes
